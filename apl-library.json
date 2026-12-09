@@ -1,20 +1,20 @@
 {
-  "name": "kiteconnect",
-  "package": "kiteconnect",
-  "version": "1.0.0",
-  "title": "مكتبة kiteconnect — مكتبة kiteconnect للغة APL للغة APL",
-  "description": "مكتبة kiteconnect للغة APL. كلمات عربية للغة APL تلف حزمة kiteconnect.",
-  "entry": "kiteconnect_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kiteconnect"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kiteconnect"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kiteconnect"
+ "name": "kiteconnect",
+ "package": "kiteconnect",
+ "version": "1.0.0",
+ "title": "مكتبة kiteconnect للغة APL",
+ "description": "مكتبة kiteconnect للغة APL. كلمات عربية للغة APL تلف حزمة kiteconnect.",
+ "entry": "kiteconnect_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kiteconnect"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kiteconnect"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kiteconnect"
 }
